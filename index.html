@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fake Account Detection System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Fake Social Media Account Detection</h1>
+  </header>
+
+  <div class="container">
+    <h2>Enter Account Details</h2>
+    <input type="number" id="followers" placeholder="Followers">
+    <input type="number" id="following" placeholder="Following">
+    <input type="number" id="posts" placeholder="Number of Posts">
+    <input type="number" id="bioLength" placeholder="Bio Length (characters)">
+    <button onclick="detectAccount()">Check Account</button>
+    <div class="result" id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
